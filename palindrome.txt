@@ -1,0 +1,21 @@
+import java.util.Scanner;
+class palindrome {
+    public static void main(String[] args) {
+        System.out.println("Enter a 3 digit number: ");
+        Scanner sc=new Scanner(System.in);
+        int num3=sc.nextInt();
+        if(num3<=999 && num3>=100){
+        int first_num=num3/100;
+         int last_num=num3%10;
+         if(first_num==last_num){
+        System.out.print("number is palindrome");}
+        else{
+            System.out.print("Number you enter is not palindrome");}
+        }
+        else{
+             System.out.println("Number is not in 3 digit !");
+        }
+   sc.close();
+        }
+    
+    }
